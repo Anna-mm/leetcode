@@ -40,12 +40,12 @@
 
 /**
  *
- * @param {*} preorder
- * @param {*} preLeft
- * @param {*} preRight
- * @param {*} inorderMap
- * @param {*} inLeft
- * @param {*} inRight
+ * @param {*} preorder 前序遍历序列
+ * @param {*} preLeft 前序遍历序列子区间的左边界
+ * @param {*} preRight 前序遍历序列子区间的右边界
+ * @param {*} inorderMap 中序遍历序列里，数值与下标的对应关系
+ * @param {*} inLeft 中序遍历序列子区间的左边界
+ * @param {*} inRight 中序遍历序列子区间的右边界
  * @returns
  */
 var myBuildTree = function (preorder, preLeft, preRight, inorderMap, inLeft, inRight) {

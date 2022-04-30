@@ -16,10 +16,12 @@
 
 // 我开始想的方案就是把符合条件的三元组存储起来，最后再去重，非常费时，而且容易超时。去重的过程不好处理。
 // 用双指针的解法更好些，看看下面代码很巧妙。
+// 二刷确实很巧妙，假装这是魏无羡的符咒。
 
 var threeSum = function(nums) {
     const len = nums.length;
     if(len < 3) return [];
+    // 先做排序
     nums = nums.sort((a, b) => a - b);
     const res = [];
 
